@@ -7,7 +7,7 @@ import "../pagesStyling/Home.css"
 import { useSelector, useDispatch } from "react-redux";
 import { useEffect } from "react";
 import { getProduct, removeError } from "../features/productSlice";
-import Loader from "../components/Loader";
+// import Loader from "../components/Loader";
 import { toast } from "react-toastify";
 
 function Home() {

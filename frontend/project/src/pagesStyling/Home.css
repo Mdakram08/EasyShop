@@ -1,220 +1,154 @@
-/* ```cs */
+
 /* =========================================================
-   HOME PRODUCTS — H&M / ZARA MINIMALIST STYLE
+   EASYSHOP HOME PAGE
+   H&M / ZARA MINIMALIST DESIGN
 ========================================================= */
 
-.home-products-container {
+/* Main Home Container */
+.home-container {
     width: 94%;
     max-width: 1600px;
-
     margin: 55px auto 80px;
-
-    display: flex;
-    flex-wrap: wrap;
-
-    justify-content: center;
-    align-items: flex-start;
-
-    gap: 28px;
-
-    box-sizing: border-box;
+    min-height: 300px;
 }
 
-
-/* =========================================================
-   HOME HEADING
-========================================================= */
-
+/* Home Heading */
 .home-heading {
+    font-size: 28px;
+    font-weight: 600;
+    color: #111;
+    letter-spacing: -0.8px;
+    margin-bottom: 35px;
+    text-align: left;
+}
+
+.home-heading b {
+    font-weight: 600;
+}
+
+/* Product Grid */
+.home-products-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 35px 20px;
     width: 100%;
+    align-items: start;
+}
 
-    margin: 0 0 42px;
-    padding: 0;
-
+/* Loading / Error / Empty Messages */
+.home-message {
+    width: 100%;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-align: center;
 
-    font-family: Arial, Helvetica, sans-serif;
+    padding: 40px 15px;
 
-    font-size: 30px;
-    font-weight: 500;
-
-    line-height: 1.2;
-    letter-spacing: 2px;
-
-    text-transform: uppercase;
-
-    color: #111;
-
-    box-sizing: border-box;
+    font-size: 15px;
+    font-weight: 400;
+    color: #777;
+    letter-spacing: 0.3px;
 }
 
-
-/* =========================================================
-   PRODUCT AREA
-========================================================= */
-
-.home-products-container > * {
-    box-sizing: border-box;
+/* Product Count */
+.home-product-count {
+    text-align: center;
+    margin: 40px 0 10px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #777;
+    letter-spacing: 0.5px;
 }
 
-
 /* =========================================================
-   LARGE DESKTOP
-========================================================= */
-
-@media (min-width: 1400px) {
-
-    .home-products-container {
-        width: 92%;
-        max-width: 1700px;
-
-        margin-top: 65px;
-
-        gap: 32px;
-    }
-
-    .home-heading {
-        font-size: 32px;
-        letter-spacing: 2.5px;
-
-        margin-bottom: 48px;
-    }
-}
-
-
-/* =========================================================
-   LAPTOP
+   LARGE LAPTOPS
 ========================================================= */
 
 @media (max-width: 1200px) {
+    .home-container {
+        width: 95%;
+    }
 
     .home-products-container {
-        width: 94%;
-
-        margin: 50px auto 70px;
-
-        gap: 25px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 30px 18px;
     }
 
     .home-heading {
-        font-size: 28px;
-        letter-spacing: 2px;
-
-        margin-bottom: 38px;
+        font-size: 25px;
     }
 }
 
-
 /* =========================================================
-   TABLET
+   TABLETS
 ========================================================= */
 
-@media (max-width: 900px) {
-
-    .home-products-container {
+@media (max-width: 768px) {
+    .home-container {
         width: 94%;
-
-        margin: 42px auto 60px;
-
-        gap: 22px;
+        margin: 35px auto 55px;
     }
 
     .home-heading {
-        font-size: 26px;
-        letter-spacing: 1.8px;
-
-        margin-bottom: 32px;
+        font-size: 23px;
+        margin-bottom: 25px;
     }
-}
-
-
-/* =========================================================
-   MOBILE
-========================================================= */
-
-@media (max-width: 600px) {
 
     .home-products-container {
-        width: 92%;
-
-        margin: 35px auto 50px;
-
-        gap: 18px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 12px;
     }
 
-    .home-heading {
-        font-size: 22px;
-        letter-spacing: 1.5px;
-
-        margin-bottom: 28px;
+    .home-message {
+        min-height: 200px;
+        font-size: 14px;
     }
 }
 
-
 /* =========================================================
-   SMALL MOBILE
+   MOBILE PHONES
 ========================================================= */
 
 @media (max-width: 480px) {
-
-    .home-products-container {
+    .home-container {
         width: 94%;
-
-        margin: 30px auto 45px;
-
-        gap: 14px;
+        margin: 25px auto 40px;
     }
 
     .home-heading {
         font-size: 20px;
-        letter-spacing: 1.2px;
+        margin-bottom: 20px;
+        letter-spacing: -0.4px;
+    }
 
-        margin-bottom: 24px;
+    .home-products-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px 10px;
+    }
+
+    .home-message {
+        min-height: 180px;
+        font-size: 13px;
+    }
+
+    .home-product-count {
+        margin-top: 30px;
+        font-size: 11px;
     }
 }
 
-
 /* =========================================================
-   VERY SMALL DEVICES
+   SMALL MOBILE PHONES
 ========================================================= */
 
-@media (max-width: 360px) {
-
+@media (max-width: 350px) {
     .home-products-container {
-        width: 94%;
-
-        margin: 25px auto 40px;
-
-        gap: 12px;
+        gap: 18px 8px;
     }
 
     .home-heading {
         font-size: 18px;
-        letter-spacing: 1px;
-
-        margin-bottom: 20px;
-    }
-}
-
-
-/* =========================================================
-   EXTRA SMALL DEVICES
-========================================================= */
-
-@media (max-width: 320px) {
-
-    .home-products-container {
-        width: 95%;
-
-        margin: 22px auto 35px;
-
-        gap: 10px;
-    }
-
-    .home-heading {
-        font-size: 17px;
-        letter-spacing: 0.8px;
-
-        margin-bottom: 18px;
     }
 }

@@ -2,7 +2,6 @@
 import dotenv from "dotenv";
 dotenv.config();
 
-
 // path
 import path from "path";
 import { fileURLToPath } from "url";
